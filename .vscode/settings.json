@@ -1,0 +1,16 @@
+{
+    "azureFunctions.deploySubpath": ".",
+    "azureFunctions.scmDoBuildDuringDeployment": true,
+    "azureFunctions.pythonVenv": ".venv",
+    "azureFunctions.projectLanguage": "Python",
+    "azureFunctions.projectRuntime": "~4",
+    "azureFunctions.projectLanguageModel": 2,
+    "debug.internalConsoleOptions": "neverOpen",
+
+    // 👇 THIS FIXES YOUR IMPORT PROBLEM
+    "python.analysis.extraPaths": [
+        "./",
+        "./utils",
+        "./calendars"
+    ]
+}
